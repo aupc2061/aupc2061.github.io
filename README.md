@@ -22,4 +22,3 @@ Write the post below the front matter in Markdown. Images can go in `assets/` an
 ## Publish
 
 Push the files to the root of the public `aupc2061.github.io` repository. In Settings → Pages, choose **Deploy from a branch**, then **main** and **/ (root)**. The site builds automatically after changes are pushed. A user site at that address belongs to the GitHub account named `aupc2061`.
-

@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <a class="back-link" href="{{ '/blog/' | relative_url }}">&larr; All posts</a>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="post-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>{% if page.description %} · {{ page.description | escape }}{% endif %}</p>
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>

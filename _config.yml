@@ -1,0 +1,11 @@
+title: Shayak Bhattacharya
+profile_photo: /assets/profile.jpg
+description: Research, projects, and notes.
+url: "https://aupc2061.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
